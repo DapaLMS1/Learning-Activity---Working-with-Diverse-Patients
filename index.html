@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DA Reflection: Diversity in Practice</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --primary-purple: #532A8C;
+            --medium-purple: #9D8ABB;
+            --light-purple: #C3ACE8;
+            --primary-green: #7ABF49;
+            --light-green: #96BF78;
+            --bg-grey: #F2F2F2;
+        }
+
+        body {
+            background-color: var(--bg-grey);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #333;
+            line-height: 1.5;
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease;
+        }
+
+        .accordion-item.active .accordion-content {
+            max-height: 800px;
+            padding-bottom: 1.25rem;
+        }
+
+        .accordion-item.active .chevron {
+            transform: rotate(180deg);
+        }
+
+        .scenario-box {
+            background-color: white;
+            border-left: 4px solid var(--light-purple);
+        }
+        
+        button:focus {
+            outline: 2px solid var(--primary-green);
+            outline-offset: -2px;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-6">
+    <!-- Increased max-width for a wider, shorter layout -->
+    <div class="max-w-5xl mx-auto">
+        <!-- Header -->
+        <header class="mb-6 text-center">
+            <p class="text-2xl font-bold" style="color: var(--primary-purple);">Working with Diverse People</p>
+            <div class="h-1 w-20 mx-auto mt-3" style="background-color: var(--primary-green);"></div>
+        </header>
+
+        <p class="mb-5 text-gray-700 text-center max-w-3xl mx-auto">
+            Use these scenarios and questions to reflect on how we can provide more inclusive care in our surgery. Select each heading to explore the practical applications.
+        </p>
+
+        <!-- Accordion Container -->
+        <div class="space-y-3">
+            
+            <!-- Item 1 -->
+            <div class="accordion-item bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+                <button class="w-full flex justify-between items-center p-4 text-left transition-colors hover:bg-gray-50" onclick="toggleAccordion(this)" aria-expanded="false">
+                    <span class="text-lg font-bold" style="color: var(--primary-purple);">1. Cultural & Religious Considerations</span>
+                    <svg class="chevron w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div class="accordion-content px-5">
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="p-3 rounded-r-lg scenario-box md:col-span-1">
+                            <p class="text-xs font-bold uppercase tracking-wider mb-1" style="color: var(--medium-purple);">The Scenario</p>
+                            <p class="text-sm">A patient is fasting for religious reasons or has dietary requirements that may affect the dental materials or medications used.</p>
+                        </div>
+                        <ul class="space-y-3 text-gray-800 md:col-span-2 py-1">
+                            <li class="flex gap-3">
+                                <span style="color: var(--primary-green);">•</span>
+                                <span>How do I adjust my advice for post-operative care or the timing of appointments to ensure the patient remains comfortable and their beliefs are respected?</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span style="color: var(--primary-green);">•</span>
+                                <span>Am I aware of which dental materials in our surgery might contain animal-derived products that could conflict with a patient's values?</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="accordion-item bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+                <button class="w-full flex justify-between items-center p-4 text-left transition-colors hover:bg-gray-50" onclick="toggleAccordion(this)" aria-expanded="false">
+                    <span class="text-lg font-bold" style="color: var(--primary-purple);">2. Disability & Accessibility</span>
+                    <svg class="chevron w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div class="accordion-content px-5">
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="p-3 rounded-r-lg scenario-box md:col-span-1">
+                            <p class="text-xs font-bold uppercase tracking-wider mb-1" style="color: var(--medium-purple);">The Scenario</p>
+                            <p class="text-sm">A patient with a physical, sensory, or intellectual disability needs to access the surgery and communicate their needs effectively.</p>
+                        </div>
+                        <ul class="space-y-3 text-gray-800 md:col-span-2 py-1">
+                            <li class="flex gap-3">
+                                <span style="color: var(--primary-green);">•</span>
+                                <span>When I set up the surgery, have I left enough space for a wheelchair, or ensured the path is clear for a patient with a vision impairment?</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span style="color: var(--primary-green);">•</span>
+                                <span>For patients with sensory needs, what practical steps—such as dimming lights or offering noise-cancelling headphones—can I take to reduce their distress?</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="accordion-item bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+                <button class="w-full flex justify-between items-center p-4 text-left transition-colors hover:bg-gray-50" onclick="toggleAccordion(this)" aria-expanded="false">
+                    <span class="text-lg font-bold" style="color: var(--primary-purple);">3. Gender & Sexual Orientation</span>
+                    <svg class="chevron w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div class="accordion-content px-5">
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="p-3 rounded-r-lg scenario-box md:col-span-1">
+                            <p class="text-xs font-bold uppercase tracking-wider mb-1" style="color: var(--medium-purple);">The Scenario</p>
+                            <p class="text-sm">Caring for LGBTQIA+ patients, including people who identify as transgender or intersex.</p>
+                        </div>
+                        <ul class="space-y-3 text-gray-800 md:col-span-2 py-1">
+                            <li class="flex gap-3">
+                                <span style="color: var(--primary-green);">•</span>
+                                <span>If a patient's preferred name or pronouns differ from our records, how do I discreetly update this and communicate it to the rest of the clinical team?</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span style="color: var(--primary-green);">•</span>
+                                <span>Do I use inclusive, neutral language (like 'partner' or 'family') rather than assuming someone's marital status or sexual orientation?</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="accordion-item bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+                <button class="w-full flex justify-between items-center p-4 text-left transition-colors hover:bg-gray-50" onclick="toggleAccordion(this)" aria-expanded="false">
+                    <span class="text-lg font-bold" style="color: var(--primary-purple);">4. Generational Differences</span>
+                    <svg class="chevron w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div class="accordion-content px-5">
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="p-3 rounded-r-lg scenario-box md:col-span-1">
+                            <p class="text-xs font-bold uppercase tracking-wider mb-1" style="color: var(--medium-purple);">The Scenario</p>
+                            <p class="text-sm">Discussing treatment plans and clinical instructions with patients from different age groups.</p>
+                        </div>
+                        <ul class="space-y-3 text-gray-800 md:col-span-2 py-1">
+                            <li class="flex gap-3">
+                                <span style="color: var(--primary-green);">•</span>
+                                <span>Am I speaking too quickly for an older patient, or using complex medical jargon that a younger patient might find confusing?</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span style="color: var(--primary-green);">•</span>
+                                <span>Do I provide extra reassurance to patients who may have had negative dental experiences in the past?</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="accordion-item bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+                <button class="w-full flex justify-between items-center p-4 text-left transition-colors hover:bg-gray-50" onclick="toggleAccordion(this)" aria-expanded="false">
+                    <span class="text-lg font-bold" style="color: var(--primary-purple);">5. Daily Self-Audit</span>
+                    <svg class="chevron w-5 h-5 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+                <div class="accordion-content px-5">
+                    <div class="p-5 rounded-lg text-white shadow-inner flex flex-col md:flex-row items-center gap-4 justify-between" style="background-color: var(--primary-purple);">
+                        <p class="text-lg italic font-light">"At the end of my shift, can I identify one moment where I changed my approach to better suit a patient’s unique background?"</p>
+                        <p class="text-xs opacity-80 uppercase tracking-widest font-bold whitespace-nowrap">Ongoing Practice</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer Note -->
+        <footer class="mt-8 p-6 rounded-xl border-t-2 bg-white" style="border-color: var(--primary-green);">
+            <p class="text-lg text-center italic font-medium leading-relaxed" style="color: var(--primary-purple);">
+                "Care is universal; the way we deliver it should be as unique as the patients we serve."
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        function toggleAccordion(element) {
+            const item = element.parentElement;
+            const isActive = item.classList.contains('active');
+            
+            // Close all items and update aria labels
+            document.querySelectorAll('.accordion-item').forEach(i => {
+                i.classList.remove('active');
+                i.querySelector('button').setAttribute('aria-expanded', 'false');
+            });
+
+            // If the selected item wasn't active, open it
+            if (!isActive) {
+                item.classList.add('active');
+                element.setAttribute('aria-expanded', 'true');
+            }
+        }
+    </script>
+</body>
+</html>
